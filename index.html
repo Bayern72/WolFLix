@@ -57,46 +57,148 @@
       }
 
       .cards {
-        height: 400px;
-        background-color: #000000;
+        width: 100%;
+        height: 700px;
+        background-color: #dd3939;
+        display: flex;
+        justify-content: center;
+        align-items: center;
       }
 
-      .footer {
+      .container-cards {
+        width: 80%; 
+        height: 100%;
+      }
+
+      .title-cards {
+        width: 100%;
+        height: 20%;
+        background-color: #c073f3;
+        display: flex;
+        align-items: center;
+      }
+
+      .title-cards h2 {
+        font-family: 'Inter', 'Sans Serif';
+        font-weight: 600;
+        font-size: 35px;
+        color: white;
+      }
+
+      .product-category {
+        width: 100%;
+        height: 70%;
+        display: flex;
+        align-items: center;
+        background-color: aqua;
+      }
+
+      .carousel-cards {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        list-style: none;
+        overflow: hidden;
+        gap: 40px;
+        padding-left: 30px;
+    }
+
+    .serie {
+        border: none;
+        border-radius: 8px;
+    }
+
+    .card {
+        border: none;
+        outline: none;
+    }
+
+    .card-img-top {
+        border-radius: 8px;
+    }
+
+
+    /*Modals*/
+
+    #modalJames .modal-dialog {
+        max-width: 650px;    /* Ancho */
+    }
+
+    .modal-header {
+        background-image: url('./images/modals/james-modal.webp');
+        background-size: cover;
+        height: 330px;
+    }
+
+    #modalJames .modal-body {
+        min-height: 250px;   /* Alto mínimo */
+        background-color: #141414;
+    }
+
+    .description-modal {
+        height: 150px;
+        background-color: #aaa;
+    }
+
+    .play-modal {
+        height: 130px;
+        background-color: #272626;
+        display: flex;
+        align-items: center;
+    }
+
+    .play-1 {
+        color: white;
+        text-decoration: none;
+        display: inline-block;
+        background: rgb(219, 7, 7);
+        padding: 10px 35px !important ;
+        font-size: 1rem;
+        font-weight: bold;
+        border-radius: 5px;
+    }
+
+    .play-1:hover {
+        background: #800101;
+        color: white;
+    }
+
+    .footer {
         height: 300px;
         background-color: #c073f3;
-      }
+    }
 
-      .nav-item {
+    .nav-item {
         margin-right: 25px;
-      }
+    }
 
-      .descript {
+    .descript {
         width: 100%;
         height: 65%;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-      }
+    }
 
-      .container-menu {
+    .container-menu {
         height: 100%;
         padding-left: 20px;
-      }
+    }
 
-      .navbar-brand {
+    .navbar-brand {
         width: 50%;
         height: 100%;
         margin-left: 30px;
-      }
+    }
 
-      .nav-link{
+    .nav-link{
         padding: 5px 15px !important;
         border-radius: 6px;
         display: inline-block;
         font-family: Arial, sans-serif;
         font-weight: 700;
-        }
+    }
 
       .btn-login{
         padding: 10px 20px;
@@ -137,8 +239,8 @@
         .dropdown-item:hover {
             background-color: rgb(28, 85, 241);
             width: 100%;
-            height: calc(100%/2);
-            color: #797979;
+            height: 50%;
+            color: #ffffff !important;
             text-align: center;
             padding-left: 25px;
             margin-top: 10px;
@@ -306,7 +408,164 @@ aria-label="Toggle navigation">
 
             <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 cards">
                 
-                <h2 class="text-white">Tendencias</h2>
+                <div class="container-cards">
+
+                    <div class="title-cards">
+                        <h2 class="text-white">Tendencias</h2>
+                    </div>
+
+                    <div class="product-category">
+
+                        <ul class="carousel-cards">
+                            <li class="page-item">
+                                <a class="page-link" href="#" aria-label="Previous">
+                                    <span aria-hidden="true">&laquo;</span>
+                                </a>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/onepiece-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;cursor: pointer;" data-bs-toggle="modal" data-bs-target="#modalJames" >
+                                            <div class="card-body">
+                                                <img src="images/james-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/intercambiados-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/apex-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/berlinyladamadearmiño-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/elespecialista.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/onepiece-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/onepiece-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/onepiece-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="serie">
+                                    <div class="box-card">
+                                        <div class="card" style="width: 240px; height: 330px;">
+                                            <div class="card-body">
+                                                <img src="images/onepiece-1.webp" class="card-img-top" alt="...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </button>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#" aria-label="Next">
+                                    <span aria-hidden="true">&raquo;</span>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <div class="modal fade" id="modalJames" tabindex="-1" aria-labelledby="modalJamesLabel" aria-hidden="true">
+    
+                            <div class="modal-dialog modal-lg modal-dialog-centered h-70">
+                                <div class="modal-content">
+            
+                                    <!-- Header -->
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="modalJamesLabel">James</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+            
+                                    <!-- Body -->
+                                    <div class="modal-body">
+                                        <div class="description-modal">
+                                            <p class="mt-3">Descripción larga del contenido aquí...</p>
+                                        </div>
+                                        <div class="play-modal">
+                                            <a class="btn play-1 ms-5" href="https://www.netflix.com/signup?serverState=Bgi3uuvcAxK9AbLBzICyOykwAvpdYonBp2WgDYG8tdo8BudFvjRfzSde7aIQ74z%2Frw0iTwfr3D1aihPQInCe%2F8Ctm14KEA9UXkKkbFQ1eGkxq1qVKU5c%2F%2FUnCMXJf625lOGNBOZxQwKXj%2F8hwL4LWqkAhiY0eV9Y7AohN%2FJSL2947yPy59RehAr55pLLc12a8CBd3W0R2X8igQLtctPuVSirmM0pvPKdBBtNIpsfm69tyeWEOs65ETBbhGEq9XPYYPL15DWbFxgGIg4KDNM8pife9dAD8AdrWQ%3D%3D">Comenzar ya <svg viewBox="0 0 24 24" width="24" height="24" data-icon="ChevronRightMedium" data-icon-id=":r4:" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" role="img"><path fill="currentColor" fill-rule="evenodd" d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z" clip-rule="evenodd"></path></svg></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                
             </div>
 
             <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 footer"></div>
